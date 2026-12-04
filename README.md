@@ -39,3 +39,22 @@ The goal is to transform raw educational data into meaningful business insights 
 
 ### 6. Revenue
 ![Revenue](Educational%20Platform%20Dashboard/Revenue.png)
+
+
+## Dataset Overview
+
+The project uses an educational platform dataset covering student information, enrollments, payments, learning activities, and course reviews.
+
+### Main Data Tables
+
+| Table | Description |
+|---|---|
+| Students | Student demographic and acquisition information |
+| Enrollments | Student enrollment records |
+| Payments | Payment and refund transactions |
+| LearningActivity | Student learning activities |
+| CourseReviews | Student ratings and course feedback |
+
+### Dataset Access
+
+[Download the Original Dataset](Educational_Platform_Analytics_Project.xlsx)
