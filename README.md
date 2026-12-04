@@ -23,7 +23,7 @@ The project uses an educational platform dataset covering student information, e
 
 ### Dataset Access
 
-[Download the Original Dataset](Educational_Platform_Analytics_Project.xlsx)
+[Download the Original Dataset](Dataset.xlsx)
 
 ## Tools & Technologies
 - Microsoft Power BI
@@ -59,6 +59,14 @@ The project uses an educational platform dataset covering student information, e
 ### 6. Revenue
 ![Revenue](Educational%20Platform%20Dashboard/Revenue.png)
 
+## Power BI Dashboard
+
+The interactive dashboard was developed using Microsoft Power BI.
+
+[Download the Power BI Dashboard](Dashboard.pbix)
+
+*Note: Download the file and open it using Power BI Desktop to explore the interactive dashboard.*
+
 ## Business Storytelling & Insights
 
 This section presents eight business insights derived from the Power BI dashboard, connecting data findings with business interpretation and actionable recommendations.
@@ -75,7 +83,7 @@ This section presents eight business insights derived from the Power BI dashboar
 
 The full analysis, supporting evidence, business impact, and recommendations are available in the following document:
 
-[View Business Storytelling & Insights](NEXORA_Business_Storytelling_Insights.docx)
+[View Business Storytelling & Insights](Business_Insights.docx)
 
 ## Project Documentation
 
