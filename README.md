@@ -6,6 +6,25 @@ This project focuses on analyzing data from an educational learning platform usi
 
 The goal is to transform raw educational data into meaningful business insights that help stakeholders understand student behavior, platform performance, enrollment trends, and learning outcomes.
 
+
+## Dataset Overview
+
+The project uses an educational platform dataset covering student information, enrollments, payments, learning activities, and course reviews.
+
+### Main Data Tables
+
+| Table | Description |
+|---|---|
+| Students | Student demographic and acquisition information |
+| Enrollments | Student enrollment records |
+| Payments | Payment and refund transactions |
+| LearningActivity | Student learning activities |
+| CourseReviews | Student ratings and course feedback |
+
+### Dataset Access
+
+[Download the Original Dataset](Educational_Platform_Analytics_Project.xlsx)
+
 ## Tools & Technologies
 - Microsoft Power BI
 - Power Query
@@ -41,20 +60,4 @@ The goal is to transform raw educational data into meaningful business insights 
 ![Revenue](Educational%20Platform%20Dashboard/Revenue.png)
 
 
-## Dataset Overview
 
-The project uses an educational platform dataset covering student information, enrollments, payments, learning activities, and course reviews.
-
-### Main Data Tables
-
-| Table | Description |
-|---|---|
-| Students | Student demographic and acquisition information |
-| Enrollments | Student enrollment records |
-| Payments | Payment and refund transactions |
-| LearningActivity | Student learning activities |
-| CourseReviews | Student ratings and course feedback |
-
-### Dataset Access
-
-[Download the Original Dataset](Educational_Platform_Analytics_Project.xlsx)
