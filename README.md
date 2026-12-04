@@ -20,24 +20,22 @@ The goal is to transform raw educational data into meaningful business insights 
 - Interactive Dashboard Design
 - Business Insights & Recommendations
 
-- ## Dashboard Preview
-
 ## Dashboard Preview
 
 ### 1. Overview
-![Overview](Screenshots/OverView.webp)
+![Overview](Educational%20Platform%20Dashboard/OverView.png)
 
 ### 2. Students & Enrollment
-![Students & Enrollment](Screenshots/Students%20%26%20Enrollment.webp)
+![Students & Enrollment](Educational%20Platform%20Dashboard/Students%20%26%20Enrollment.png)
 
 ### 3. Courses & Learning
-![Courses & Learning](Screenshots/Courses%26Learning.webp)
+![Courses & Learning](Educational%20Platform%20Dashboard/Courses%26Learning.png)
 
 ### 4. Attendance & Engagement
-![Attendance & Engagement](Screenshots/Attendance%26Engagement.webp)
+![Attendance & Engagement](Educational%20Platform%20Dashboard/Attendance%26Engagement.png)
 
 ### 5. Instructors & Satisfaction
-![Instructors & Satisfaction](Screenshots/Instructors%26Satisfaction.webp)
+![Instructors & Satisfaction](Educational%20Platform%20Dashboard/Instructors%26Satisfaction.png)
 
 ### 6. Revenue
-![Revenue](Screenshots/Revenue.webp)
+![Revenue](Educational%20Platform%20Dashboard/Revenue.png)
