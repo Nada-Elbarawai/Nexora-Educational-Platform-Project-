@@ -59,5 +59,21 @@ The project uses an educational platform dataset covering student information, e
 ### 6. Revenue
 ![Revenue](Educational%20Platform%20Dashboard/Revenue.png)
 
+## Business Storytelling & Insights
 
+This section presents eight business insights derived from the Power BI dashboard, connecting data findings with business interpretation and actionable recommendations.
+
+### Key Topics
+- Revenue Performance
+- Student Acquisition Channels
+- Course Completion & Dropout
+- Instructor Completion Performance
+- Learner Satisfaction
+- Revenue by Course
+- Learning Activity Mix
+- Course Completion Leaders
+
+The full analysis, supporting evidence, business impact, and recommendations are available in the following document:
+
+[View Business Storytelling & Insights](NEXORA_Business_Storytelling_Insights.docx)
 
