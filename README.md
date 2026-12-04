@@ -77,3 +77,9 @@ The full analysis, supporting evidence, business impact, and recommendations are
 
 [View Business Storytelling & Insights](NEXORA_Business_Storytelling_Insights.docx)
 
+## Project Documentation
+
+The complete project documentation covers the analytical workflow, including data preparation, data modeling, DAX, KPI development, dashboard development, and business insights.
+
+[View Project Documentation](Documentation/Project_Documentation.md)
+
