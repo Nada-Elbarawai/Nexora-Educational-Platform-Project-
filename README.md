@@ -22,20 +22,22 @@ The goal is to transform raw educational data into meaningful business insights 
 
 - ## Dashboard Preview
 
+## Dashboard Preview
+
 ### 1. Overview
-![Overview](Screenshots/01_Overview.png)
+![Overview](Screenshots/OverView.webp)
 
 ### 2. Students & Enrollment
-![Students & Enrollment](Screenshots/02_Students_Enrollment.png)
+![Students & Enrollment](Screenshots/Students%20%26%20Enrollment.webp)
 
 ### 3. Courses & Learning
-![Courses & Learning](Screenshots/03_Courses_Learning.png)
+![Courses & Learning](Screenshots/Courses%26Learning.webp)
 
 ### 4. Attendance & Engagement
-![Attendance & Engagement](Screenshots/04_Attendance_Engagement.png)
+![Attendance & Engagement](Screenshots/Attendance%26Engagement.webp)
 
 ### 5. Instructors & Satisfaction
-![Instructors & Satisfaction](Screenshots/05_Instructors_Satisfaction.png)
+![Instructors & Satisfaction](Screenshots/Instructors%26Satisfaction.webp)
 
 ### 6. Revenue
-![Revenue](Screenshots/06_Revenue.png)
+![Revenue](Screenshots/Revenue.webp)
