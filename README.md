@@ -42,7 +42,7 @@ The project uses an educational platform dataset covering student information, e
 ## Dashboard Preview
 
 ### 1. Overview
-![Overview](Educational%20Platform%20Dashboard/OverView.png)
+![Overview](Educational%20Platform%20Dashboard/Overview.png)
 
 ### 2. Students & Enrollment
 ![Students & Enrollment](Educational%20Platform%20Dashboard/Students%20%26%20Enrollment.png)
