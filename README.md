@@ -42,23 +42,25 @@ The project uses an educational platform dataset covering student information, e
 ## Dashboard Preview
 
 ### 1. Overview
-![Overview](Educational%20Platform%20Dashboard/Overview.png)
+## Dashboard Preview
+
+### 1. Overview
+![Overview](Dashboard_Visuals/OverView.png)
 
 ### 2. Students & Enrollment
-![Students & Enrollment](Educational%20Platform%20Dashboard/Students%20%26%20Enrollment.png)
+![Students & Enrollment](Dashboard_Visuals/Students%20%26%20Enrollment.png)
 
 ### 3. Courses & Learning
-![Courses & Learning](Educational%20Platform%20Dashboard/Courses%26Learning.png)
+![Courses & Learning](Dashboard_Visuals/Courses%26Learning.png)
 
 ### 4. Attendance & Engagement
-![Attendance & Engagement](Educational%20Platform%20Dashboard/Attendance%26Engagement.png)
+![Attendance & Engagement](Dashboard_Visuals/Attendance%26Engagement.png)
 
 ### 5. Instructors & Satisfaction
-![Instructors & Satisfaction](Educational%20Platform%20Dashboard/Instructors%26Satisfaction.png)
+![Instructors & Satisfaction](Dashboard_Visuals/Instructors%26Satisfaction.png)
 
 ### 6. Revenue
-![Revenue](Educational%20Platform%20Dashboard/Revenue.png)
-
+![Revenue](Dashboard_Visuals/Revenue.png)
 ## Power BI Dashboard
 
 The interactive dashboard was developed using Microsoft Power BI.
